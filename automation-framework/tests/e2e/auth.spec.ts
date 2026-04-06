@@ -3,7 +3,7 @@ import { LoginPage } from '../../pages/LoginPage';
 import * as dotenv from 'dotenv';
 dotenv.config();
 
-// These tests run without saved auth state — they test the login flow itself
+// These tests run without saved auth state — they test the login flow itself and negative scenarios
 test.use({ storageState: { cookies: [], origins: [] } });
 
 test.describe('Authentication Tests', () => {
